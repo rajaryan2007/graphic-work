@@ -3,92 +3,60 @@
   "entity": {
     "type": "individual",
     "role": "contributor",
-    "name": "raj aryan",
+    "name": "Raj Aryan",
     "email": "rajaryan1492007@gmail.com",
-    "phone": "",
-    "description": "I am a 19 year old selftaught graphics programmer from India and a contributor to Mesa and Blender. i bought my first computer by working in a factory at 15 and have been programming for about 2.5 years. My work focuses on Vulkan: Blenders Vulkan backend (most of my merged Blender patches, reviewed by the Vulkan backend lead) and Mesa (NIR and Vulkan driver work). i also build UHE an open-source C++/Vulkan engine",
+    "description": "Im Raj 19 from Delhi . I worked in a factory when I was 15 to buy my first computer, and Ive been teaching myself programming for about 2.5 years. I started with web dev, then got hooked on graphics through The Cherno and LearnOpenGL, and moved to Vulkan about a year ago. My first open-source PR took me almost 6 months to get right. Now I contribute to Blender's Vulkan backend (5 of my 6 merged Blender PRs are Vulkan work, reviewed by Blender devs) and to Mesa. I'm studying BCA through IGNOU alongside this.",
     "webpageUrl": {
-      "url": "https://github.com/rajaryan2007"
+      "url": "https://github.com/rajaryan2007/graphic-work",
+      "wellKnown": "https://github.com/rajaryan2007/graphic-work/blob/main/.well-known/funding-manifest-urls"
     }
   },
   "projects": [
     {
-      "guid": "blender-vulkan",
-      "name": "blender vulkan backend",
-      "description": "blender 5.3 made Vulkan the default GPU backend on Linux and Windows, moving millions of users onto Vulkan across many GPUs and drivers. I contribute fixes and improvements to the Vulkan backend and help investigate bugs that turn out to be driver issues.",
+      "guid": "vulkan-blender-mesa",
+      "name": "Vulkan work in Blender and Mesa",
+      "description": "I work on two sides of the same problem. In Blender I fix and improve the Vulkan backend, and in Mesa I work on NIR and the Vulkan drivers underneath it. Blender 5.3 just made Vulkan the default on Linux and Windows, so a lot of new bugs are showing up, and some of them are actually driver bugs, not Blender bugs. I like tracking those down. For example, Blender recently hit an llvmpipe line-rendering bug, and I helped Jeroen get his fix into Mesa's process. All my merged and open PRs, plus my forks, are linked in this repo's README.",
       "webpageUrl": {
-        "url": "https://www.blender.org"
+        "url": "https://github.com/rajaryan2007/graphic-work",
+        "wellKnown": "https://github.com/rajaryan2007/graphic-work/blob/main/.well-known/funding-manifest-urls"
       },
       "repositoryUrl": {
-        "url": "https://projects.blender.org/rajaryan-2/blender",
-        "wellKnown": "https://projects.blender.org/blender/blender"
+        "url": "https://github.com/rajaryan2007/graphic-work",
+        "wellKnown": "https://github.com/rajaryan2007/graphic-work/blob/main/.well-known/funding-manifest-urls"
       },
-      "licenses": [
-        "spdx:GPL-2.0-or-later"
-      ],
-      "tags": [
-        "graphics",
-        "vulkan",
-        "3d",
-        "blender",
-        "gpu"
-      ]
-    },
-    {
-      "guid": "mesa",
-      "name": "Mesa 3D",
-      "description": "Mesa provides the open-source graphics drivers used on Linux (RADV, NVK, lavapipe and others). I contribute to NIR and Vulkan driver code, and help connect Blender's Vulkan issues with fixes in the drivers underneath . i give my own fork repo so u can check .",
-      "webpageUrl": {
-        "url": "https://mesa3d.org"
-      },
-      "repositoryUrl": {
-        "url": "https://gitlab.freedesktop.org/rajaryan1492007/mesa",
-        "wellKnown": "https://gitlab.freedesktop.org/mesa/mesa"
-      },
-      "licenses": [
-        "spdx:MIT"
-      ],
-      "tags": [
-        "graphics",
-        "linux",
-        "drivers",
-        "vulkan"
-      ]
+      "licenses": ["spdx:MIT"],
+      "tags": ["graphics", "vulkan", "blender", "mesa", "gpu", "drivers"]
     }
   ],
   "funding": {
     "channels": [
       {
-        "guid": "bank",
+        "guid": "bank-transfer",
         "type": "bank",
         "address": "",
-        "description": "can u email be or somewhere i never recevice money may throw bank detail i can give or something in email :)."
+        "description": "Bank transfer in India. Just email me and I'll send my bank details privately."
       }
     ],
     "plans": [
       {
-        "guid": "bank",
+        "guid": "test-gpu",
         "status": "active",
-        "name": "Test GPU for NVIDIA driver coverage",
-        "description": "My only GPU is an AMD Vega 7 iGPU (RADV) that is very old . A second GPU (NVIDIA RTX 5060, about INR 65,000 at current prices) would let me reproduce and test Blender Vulkan issues on NVIDIA, both through Mesa's open-source NVK driver and NVIDIA's own driver",
+        "name": "A second GPU for testing",
+        "description": "Right now my only GPU is the Vega 7 integrated graphics in my Ryzen 5 5600GT. It's an older AMD architecture, so I can only test on one vendor and one old chip. Most Blender users are on NVIDIA, and when someone reports a Vulkan bug on NVIDIA, I simply can't reproduce it. An RTX 5060 (around INR 65,000 here right now) would let me test both Mesa's open NVK driver and NVIDIA's own driver. This is the thing I need most.",
         "amount": 65000,
         "currency": "INR",
         "frequency": "one-time",
-        "channels": [
-          "bank"
-        ]
+        "channels": ["bank-transfer"]
       },
       {
-        "guid": "bank",
+        "guid": "fellowship-6-months",
         "status": "active",
-        "name": "6-month Vulkan contributor fellowship",
-        "description": "(optional tho if you want but gpu is really important :) )Six months of focused work on Blenders Vulkan backend and related Mesa driver issues after Vulkan became Blender's default in 5.3. Covers living costs (about INR 15,000/month) so I can reduce side work and spend that time on upstream contributions. I will publish a short public progress update every month",
+        "name": "6 months of focused Vulkan work",
+        "description": "At the moment I spend part of my time on side work to cover my expenses. About INR 15,000 a month would let me cut that down and spend those hours on Blender's Vulkan backend and the Mesa bugs behind it, especially now that Vulkan is Blender's default. I'll post a short update every month in this repo so you can see what I actually did.",
         "amount": 90000,
         "currency": "INR",
         "frequency": "one-time",
-        "channels": [
-          "bank"
-        ]
+        "channels": ["bank-transfer"]
       }
     ],
     "history": []
