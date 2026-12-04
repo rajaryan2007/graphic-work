@@ -1,0 +1,96 @@
+{
+  "version": "v1.0.0",
+  "entity": {
+    "type": "individual",
+    "role": "contributor",
+    "name": "raj aryan",
+    "email": "rajaryan1492007@gmail.com",
+    "phone": "",
+    "description": "I am a 19 year old selftaught graphics programmer from India and a contributor to Mesa and Blender. i bought my first computer by working in a factory at 15 and have been programming for about 2.5 years. My work focuses on Vulkan: Blenders Vulkan backend (most of my merged Blender patches, reviewed by the Vulkan backend lead) and Mesa (NIR and Vulkan driver work). i also build UHE an open-source C++/Vulkan engine",
+    "webpageUrl": {
+      "url": "https://github.com/rajaryan2007"
+    }
+  },
+  "projects": [
+    {
+      "guid": "blender-vulkan",
+      "name": "blender vulkan backend",
+      "description": "blender 5.3 made Vulkan the default GPU backend on Linux and Windows, moving millions of users onto Vulkan across many GPUs and drivers. I contribute fixes and improvements to the Vulkan backend and help investigate bugs that turn out to be driver issues.",
+      "webpageUrl": {
+        "url": "https://www.blender.org"
+      },
+      "repositoryUrl": {
+        "url": "https://projects.blender.org/rajaryan-2/blender",
+        "wellKnown": "https://projects.blender.org/blender/blender"
+      },
+      "licenses": [
+        "spdx:GPL-2.0-or-later"
+      ],
+      "tags": [
+        "graphics",
+        "vulkan",
+        "3d",
+        "blender",
+        "gpu"
+      ]
+    },
+    {
+      "guid": "mesa",
+      "name": "Mesa 3D",
+      "description": "Mesa provides the open-source graphics drivers used on Linux (RADV, NVK, lavapipe and others). I contribute to NIR and Vulkan driver code, and help connect Blender's Vulkan issues with fixes in the drivers underneath . i give my own fork repo so u can check .",
+      "webpageUrl": {
+        "url": "https://mesa3d.org"
+      },
+      "repositoryUrl": {
+        "url": "https://gitlab.freedesktop.org/rajaryan1492007/mesa",
+        "wellKnown": "https://gitlab.freedesktop.org/mesa/mesa"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "graphics",
+        "linux",
+        "drivers",
+        "vulkan"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank",
+        "type": "bank",
+        "address": "",
+        "description": "can u email be or somewhere i never recevice money may throw bank detail i can give or something in email :)."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "bank",
+        "status": "active",
+        "name": "Test GPU for NVIDIA driver coverage",
+        "description": "My only GPU is an AMD Vega 7 iGPU (RADV) that is very old . A second GPU (NVIDIA RTX 5060, about INR 65,000 at current prices) would let me reproduce and test Blender Vulkan issues on NVIDIA, both through Mesa's open-source NVK driver and NVIDIA's own driver",
+        "amount": 65000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "bank"
+        ]
+      },
+      {
+        "guid": "bank",
+        "status": "active",
+        "name": "6-month Vulkan contributor fellowship",
+        "description": "(optional tho if you want but gpu is really important :) )Six months of focused work on Blenders Vulkan backend and related Mesa driver issues after Vulkan became Blender's default in 5.3. Covers living costs (about INR 15,000/month) so I can reduce side work and spend that time on upstream contributions. I will publish a short public progress update every month",
+        "amount": 90000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "bank"
+        ]
+      }
+    ],
+    "history": []
+  }
+}
